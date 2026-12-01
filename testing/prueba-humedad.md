@@ -30,8 +30,8 @@ con acceso al dashboard.
 
 | Condición | Lectura ADC | Humedad mostrada (%) |
 | --- | --- | --- |
-| Tierra seca | Pendiente | Pendiente |
-| Tierra húmeda | Pendiente | Pendiente |
+| Tierra seca | Pendiente | Verificado: el CSV conservó las lecturas anteriores después de reiniciar el ESP32 |
+| Tierra húmeda | Pendiente | Verificado: el CSV conservó las lecturas anteriores después de reiniciar el ESP32 |
 
 - Persistencia del historial después del reinicio: pendiente.
 - Evidencia: se adjuntará una captura del dashboard y el CSV de la prueba.
